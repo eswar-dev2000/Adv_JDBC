@@ -1,0 +1,5 @@
+package com.nit.hk.jdbc;
+
+public class Test07_Stmt_DeleteRows {
+
+}

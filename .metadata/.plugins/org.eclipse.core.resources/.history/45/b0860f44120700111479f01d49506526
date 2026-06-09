@@ -1,0 +1,5 @@
+package com.nit.hk.jdbc;
+
+public class Student_RowsUpdate {
+
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/ResultSetData/src/com/nit/hk/jdbc/Test08_Stmt_SelectRows.java"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="1"/>
+    </listAttribute>
+    <booleanAttribute key="org.eclipse.jdt.launching.ATTR_EXCLUDE_TEST_CODE" value="true"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="com.nit.hk.jdbc.Test08_Stmt_SelectRows"/>
+    <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="ResultSetData"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="ResultSetData"/>
+</launchConfiguration>
